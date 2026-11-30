@@ -20,6 +20,12 @@ species:
     image: images/species/Blue-winged-Kookaburra.jpg
     examples:
       - url: "https://api.acousticobservatory.org/audio_recordings/951367/media.mp3?end_offset=6566&start_offset=6546"
+  - name: "Australian Green Tree Frog"
+    description: "A large, smooth-skinned green frog that often shelters around buildings and calls with a deep, repeated 'crawk-crawk-crawk' in the wet season."
+    tag_ids: [27672]
+    image: images/species/Australian-Green-Tree-Frog.jpg
+    examples:
+      - url: "https://api.acousticobservatory.org/audio_recordings/953368/media.mp3?end_offset=672&start_offset=652"
   - name: "Red-collared Lorikeet"
     description: "A brilliantly coloured northern lorikeet with an orange-red collar that travels in fast, noisy flocks between flowering trees."
     tag_ids: [27008]
@@ -38,12 +44,6 @@ species:
     image: images/species/Brush-Cuckoo.jpg
     examples:
       - url: "https://api.acousticobservatory.org/audio_recordings/946877/media.mp3?end_offset=5864&start_offset=5844"
-  - name: "Brown Honeyeater"
-    description: "A small, plain honeyeater with a yellow mark behind the eye and a surprisingly loud, rich and varied song."
-    tag_ids: [26701]
-    image: images/species/Brown-Honeyeater.jpg
-    examples:
-      - url: "https://api.acousticobservatory.org/audio_recordings/954196/media.mp3?end_offset=5960&start_offset=5940"
 ---
 
 ## Why Your Contributions <em>Matter</em>

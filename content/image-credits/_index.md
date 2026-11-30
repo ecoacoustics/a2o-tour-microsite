@@ -208,11 +208,12 @@ credits:
     source: https://www.birdlifephotography.org.au/
     license: All rights reserved
     image: images/species/Wonga-Pigeon.jpg
-  - title: Yellow-tailed Black-Cockatoo
-    author: Stephen Garth
-    source: https://www.birdlifephotography.org.au/
-    license: All rights reserved
-    image: images/species/Yellow-tailed-Black-Cockatoo.jpg
+  - title: Eastern Whipbird
+    author: "Damien O'Donnell"
+    source: https://www.inaturalist.org/observations/334807791
+    license: CC BY
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    image: images/species/Eastern-Whipbird.jpg
   - title: Yellow-bellied Glider
     author: David White
     source: https://www.inaturalist.org/photos/60158566
@@ -328,6 +329,17 @@ credits:
     license: CC BY-SA 4.0
     license_url: https://creativecommons.org/licenses/by-sa/4.0
     image: images/species/Australasian-Swamphen.jpg
+  - title: Yellow-tailed Black-Cockatoo
+    author: Stephen Garth
+    source: https://www.birdlifephotography.org.au/
+    license: All rights reserved
+    image: images/species/Yellow-tailed-Black-Cockatoo.jpg
+  - title: Eastern Banjo Frog
+    author: "spacegecko"
+    source: https://www.inaturalist.org/observations/397638319
+    license: CC BY
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    image: images/species/Eastern-Banjo-Frog.jpg
 
   # Litchfield Savanna
   - title: Litchfield National Park
@@ -348,6 +360,12 @@ credits:
     license: CC BY-SA 4.0
     license_url: https://creativecommons.org/licenses/by-sa/4.0
     image: images/species/Blue-winged-Kookaburra.jpg
+  - title: Australian Green Tree Frog
+    author: "Mark Bolnik"
+    source: https://www.inaturalist.org/observations/99759762
+    license: CC BY
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    image: images/species/Australian-Green-Tree-Frog.jpg
   - title: Red-collared Lorikeet
     author: "JJ Harrison"
     source: https://commons.wikimedia.org/wiki/File:Red-collared_Lorikeet_-_Lyons.jpg
@@ -366,12 +384,6 @@ credits:
     license: CC BY
     license_url: https://creativecommons.org/licenses/by/4.0
     image: images/species/Brush-Cuckoo.jpg
-  - title: Brown Honeyeater
-    author: "Andrew Mercer (www.baldwhiteguy.co.nz)"
-    source: https://commons.wikimedia.org/wiki/File:Brown_Honeyeater_-_AndrewMercer_-_DSC01010.jpg
-    license: CC BY-SA 4.0
-    license_url: https://creativecommons.org/licenses/by-sa/4.0
-    image: images/species/Brown-Honeyeater.jpg
 
   # Newhaven
   - title: Crimson Chat

@@ -32,12 +32,12 @@ species:
     image: images/species/Southern-Brown-Tree-Frog.jpg
     examples:
       - url: "https://api.acousticobservatory.org/audio_recordings/1213850/media.mp3?end_offset=2665&start_offset=2645"
-  - name: "Yellow-tailed Black-Cockatoo"
-    description: "A large black cockatoo with yellow cheek and tail panels that feeds on seeds and wood-boring grubs and gives a far-carrying, wailing call."
-    tag_ids: [27654]
-    image: images/species/Yellow-tailed-Black-Cockatoo.jpg
+  - name: "Eastern Whipbird"
+    description: "A shy, crested olive-green bird of dense forest undergrowth, named for the male's long whistle and explosive whip-crack, which the female often answers."
+    tag_ids: [26628]
+    image: images/species/Eastern-Whipbird.jpg
     examples:
-      - url: "https://api.acousticobservatory.org/audio_recordings/1214877/media.mp3?end_offset=5485&start_offset=5465"
+      - url: "https://api.acousticobservatory.org/audio_recordings/1215122/media.mp3?end_offset=1499&start_offset=1479"
   - name: "Bell Miner"
     description: "A colonial green honeyeater whose constant, tinkling bell-like calls ring through the forest understorey."
     tag_ids: [26757]
