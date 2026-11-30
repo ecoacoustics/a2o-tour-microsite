@@ -38,6 +38,12 @@ species:
     image: images/species/Lewins-Rail.jpg
     examples:
       - url: "https://api.acousticobservatory.org/audio_recordings/821355/media.mp3?end_offset=1668&start_offset=1648"
+  - name: "Eastern Banjo Frog"
+    description: "A large burrowing frog, also known as the pobblebonk, that calls from the water's edge with a short, resonant 'bonk' like a plucked banjo string."
+    tag_ids: [27651]
+    image: images/species/Eastern-Banjo-Frog.jpg
+    examples:
+      - url: "https://api.acousticobservatory.org/audio_recordings/819152/media.mp3?end_offset=898&start_offset=878"
   - name: "Musk Duck"
     description: "A heavy-bodied diving duck whose males carry a leathery lobe under the bill and display with splashing kicks, whistles and loud 'plonks'."
     tag_ids: [27022]
